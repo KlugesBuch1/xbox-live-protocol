@@ -68,4 +68,4 @@ in the repository: <https://github.com/KlugesBuch1/xbox-live-protocol>
 
 ## License
 
-MIT.
+MIT. See [LICENSE](LICENSE).
