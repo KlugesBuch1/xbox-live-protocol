@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Send a tokenless request to the read routes in endpoints.yaml.
 
-The probe does not log in and does not send an Authorization header. A 401 or
+The probe doesn't log in and doesn't send an Authorization header. A 401 or
 403 prove the route exists. A 404 means the path is dead or a missing object.
 """
 
