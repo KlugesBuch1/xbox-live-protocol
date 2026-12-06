@@ -45,7 +45,7 @@ impl Auth {
     /// the user, then call [`Auth::poll_device_code`] with the returned value.
     ///
     /// Returns [`AuthError::Api`] if Microsoft rejects the request and
-    /// [`AuthError::Transport`] if it cannot be sent.
+    /// [`AuthError::Transport`] if it can't be sent.
     pub async fn request_device_code(&self) -> Result<DeviceCode, AuthError> {
         let response = self
             .client
@@ -77,7 +77,7 @@ impl Auth {
     ///
     /// Returns [`AuthError::Api`] for any other error response,
     /// [`AuthError::Transport`] on a network failure and [`AuthError::Decode`]
-    /// for a body that is not the expected JSON.
+    /// for a body that's not the expected JSON.
     pub async fn poll_device_code(&self, code: &DeviceCode) -> Result<LiveToken, AuthError> {
         let started = Instant::now();
         let mut interval = code.interval;

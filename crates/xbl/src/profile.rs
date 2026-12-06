@@ -27,7 +27,7 @@ struct ProfileResponse {
 
 /// One entry from `profileUsers`.
 ///
-/// The settings are a list, so a field can be absent when the service does not
+/// The settings are a list, so a field can be absent when the service doesn't
 /// return it. Read a value with [`Profile::setting`] instead of assuming it
 /// exists.
 #[derive(Debug, Deserialize)]
@@ -54,7 +54,7 @@ pub struct ProfileSetting {
 }
 
 impl Profile {
-    /// Returns the value of one setting, or `None` if the service did not
+    /// Returns the value of one setting, or `None` if the service didn't
     /// return it.
     #[must_use]
     pub fn setting(&self, id: &str) -> Option<&str> {

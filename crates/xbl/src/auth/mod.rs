@@ -48,9 +48,9 @@ const SANDBOX: &str = "RETAIL";
 const DEVICE_TYPE: &str = "Win32";
 /// The client version sent in the device token request.
 const CLIENT_VERSION: &str = "0.0.0";
-/// The default poll interval when the service does not send one.
+/// The default poll interval when the service doesn't send one.
 const DEFAULT_POLL_INTERVAL: Duration = Duration::from_secs(5);
-/// The default device-code lifetime when the service does not send one.
+/// The default device-code lifetime when the service doesn't send one.
 const DEFAULT_DEVICE_CODE_LIFETIME: Duration = Duration::from_secs(900);
 /// The interval increase that the service asks for with `slow_down`.
 const SLOW_DOWN_INCREMENT: Duration = Duration::from_secs(5);

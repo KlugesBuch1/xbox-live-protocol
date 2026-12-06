@@ -15,7 +15,7 @@ use crate::error::Error;
 /// The host that serves the profile routes.
 const DEFAULT_BASE_URL: &str = "https://profile.xboxlive.com";
 
-/// How long one request may take before it is aborted.
+/// How long one request may take before it's aborted.
 const TIMEOUT: Duration = Duration::from_secs(30);
 
 /// A client that sends Xbox Live requests with one account's token.

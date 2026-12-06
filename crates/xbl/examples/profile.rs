@@ -1,6 +1,6 @@
 //! Runs the live device-code auth chain and prints the signed-in profile.
 //!
-//! The example prints the gamertag and the gamerscore. The token is not
+//! The example prints the gamertag and the gamerscore. The token isn't
 //! printed or written.
 
 use xbl::auth::Auth;

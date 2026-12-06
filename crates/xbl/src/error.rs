@@ -14,7 +14,7 @@ pub enum Error {
     /// The auth chain failed before a request was sent.
     #[error(transparent)]
     Auth(#[from] AuthError),
-    /// The request could not be sent or the response could not be read.
+    /// The request couldn't be sent or the response couldn't be read.
     #[error("network request failed")]
     Transport(#[from] reqwest::Error),
     /// The service answered with a non-success status.
@@ -25,7 +25,7 @@ pub enum Error {
         /// The raw response body.
         body: String,
     },
-    /// A JSON response body could not be decoded.
+    /// A JSON response body couldn't be decoded.
     #[error("could not decode JSON")]
     Decode(#[from] serde_json::Error),
     /// The service answered 200 with an empty `profileUsers` list.

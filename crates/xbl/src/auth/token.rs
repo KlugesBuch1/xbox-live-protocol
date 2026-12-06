@@ -10,7 +10,7 @@ use super::{Auth, AuthError, CLIENT_ID, REFRESH_GRANT, SCOPE, read_json};
 
 /// The device-code response that the user has to act on.
 ///
-/// The `device_code` is a credential and is not shown in `Debug`. Show
+/// The `device_code` is a credential and isn't shown in `Debug`. Show
 /// [`DeviceCode::user_code`] and [`DeviceCode::verification_uri`] instead.
 #[derive(Clone)]
 pub struct DeviceCode {
@@ -61,7 +61,7 @@ impl fmt::Debug for DeviceCode {
 
 /// The Microsoft account tokens from `login.live.com/oauth20_token.srf`.
 ///
-/// This type does not implement `Display`, and its `Debug` output redacts both
+/// This type doesn't implement `Display`, and its `Debug` output redacts both
 /// tokens.
 #[derive(Clone)]
 pub struct LiveToken {
@@ -123,7 +123,7 @@ impl fmt::Debug for LiveToken {
 /// The Xbox Live token and user hash from SISU.
 ///
 /// Use [`XboxToken::authorization_header`] to build the `Authorization` value.
-/// This type does not implement `Display`, and its `Debug` output redacts the
+/// This type doesn't implement `Display`, and its `Debug` output redacts the
 /// token.
 #[derive(Clone)]
 pub struct XboxToken {
@@ -200,7 +200,7 @@ impl Auth {
     ///
     /// This is the refresh grant, not a new SISU call. Pass the result to
     /// [`Auth::authenticate`] to get a fresh Xbox Live token. The refresh token
-    /// is a credential and is not stored by this client.
+    /// is a credential and isn't stored by this client.
     ///
     /// Returns [`AuthError::Api`] when the token endpoint rejects the refresh
     /// token, [`AuthError::Transport`] on a network failure and

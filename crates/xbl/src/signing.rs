@@ -7,7 +7,7 @@
 //! <https://github.com/KlugesBuch1/xbox-live-protocol/blob/main/docs/signing.md>
 //!
 //! The signed payload and the `Signature` header use different layouts: the
-//! payload has separator bytes between its fields, the header does not.
+//! payload has separator bytes between its fields, the header doesn't.
 
 use base64::{Engine as _, engine::general_purpose::STANDARD};
 use p256::ecdsa::signature::Signer;
@@ -29,7 +29,7 @@ const SIGNATURE_HEADER_LEN: usize = 4 + 8 + 64;
 
 /// A Win32 FILETIME timestamp: 100-nanosecond ticks since 1 January 1601 UTC.
 ///
-/// The server does not check this value against the clock. A wrong timestamp
+/// The server doesn't check this value against the clock. A wrong timestamp
 /// is accepted as long as the same bytes are signed and sent.
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 pub struct FileTime(u64);
@@ -50,8 +50,8 @@ impl FileTime {
 
     /// Returns the current UTC time with one-second precision.
     ///
-    /// The server does not compare this value with its own clock. A timestamp
-    /// that is a little off is accepted as long as the same bytes are signed
+    /// The server doesn't compare this value with its own clock. A timestamp
+    /// that's a little off is accepted as long as the same bytes are signed
     /// and sent.
     #[must_use]
     pub fn now() -> Self {
@@ -76,7 +76,7 @@ impl FileTime {
 /// method | 0x00 | path and query | 0x00 0x00 | body | 0x00
 /// ```
 ///
-/// The body is copied byte for byte. Do not parse and re-serialize it before
+/// The body is copied byte for byte. Don't parse and re-serialize it before
 /// signing.
 pub struct PayloadBuilder<'a> {
     filetime: FileTime,
@@ -90,7 +90,7 @@ impl<'a> PayloadBuilder<'a> {
     ///
     /// `method` is the HTTP method, for example `POST`. `path_and_query` is the
     /// request target with its query, for example `/authorize?x=1`, exactly as
-    /// it is sent on the wire (including %-encoding).
+    /// it's sent on the wire (including %-encoding).
     pub const fn new(
         filetime: FileTime,
         method: &'a str,

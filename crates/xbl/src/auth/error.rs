@@ -11,7 +11,7 @@ pub enum AuthError {
     /// The sign-in failed before or during the token exchange.
     #[error("authentication failed: {0}")]
     Auth(String),
-    /// The request could not be sent or the response could not be read.
+    /// The request couldn't be sent or the response couldn't be read.
     #[error("network request failed")]
     Transport(#[from] reqwest::Error),
     /// The service answered with a non-success status.
@@ -22,7 +22,7 @@ pub enum AuthError {
         /// The raw response body.
         body: String,
     },
-    /// A JSON request or response body could not be encoded or decoded.
+    /// A JSON request or response body couldn't be encoded or decoded.
     #[error("could not decode JSON")]
     Decode(#[from] serde_json::Error),
 }
