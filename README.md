@@ -9,7 +9,7 @@ Unofficial. Not affiliated with Microsoft.
 
 ## Repo content
 
-| Path | What is there |
+| Path | What's there |
 | --- | --- |
 | `endpoints.yaml` | 76 routes with host, path, auth and contract version |
 | `docs/` | One page per area |
@@ -73,6 +73,6 @@ python tools/probe.py
 
 ## Keep in mind
 
-Routes can disappear, and a response shape can change (even within the same contract version). Run the probe before you trust a route, and keep the `X-Xbl-Contract-Version` value from the entry. Observed headers are not automatically required for a route to work.
+Routes can disappear, and a response shape can change (even within the same contract version). Run the probe before you trust a route, and keep the `X-Xbl-Contract-Version` value from the entry. Observed headers aren't automatically required for a route to work.
 
 Last check: 2026-11-05
